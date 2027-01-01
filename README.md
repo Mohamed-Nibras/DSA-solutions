@@ -70,10 +70,10 @@ The primary objective is to recognize reusable algorithmic patterns and develop 
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | 66 |
+| Easy | 67 |
 | Medium | 3 |
 | Hard | 0 |
-| **Total** | **69** |
+| **Total** | **70** |
 
 Detailed problem tracking, patterns learned, and progress for each difficulty are maintained in the respective folder READMEs.
 
