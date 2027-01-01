@@ -10,9 +10,9 @@ The primary objective of these problems is to strengthen algorithmic fundamental
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | **67** |
+| Easy | **68** |
 
-**Last Updated:** 19 November 2026
+**Last Updated:** 01 January 2027
 
 ---
 
@@ -87,6 +87,7 @@ The primary objective of these problems is to strengthen algorithmic fundamental
 | 1160 | Find Words That Can Be Formed by Characters | Character Frequency Counting |
 | 1299 | Replace Elements with Greatest Element on Right Side | Running Maximum |
 | 0303 | Range Sum Query - Immutable | Prefix Sum |
+| 1991 | Find the Middle Index in Array | Running Sum / Prefix Sum |
 
 ---
 
