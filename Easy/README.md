@@ -10,9 +10,9 @@ The primary objective of these problems is to strengthen algorithmic fundamental
 
 | Difficulty | Solved |
 |------------|--------|
-| Easy | **68** |
+| Easy | **69** |
 
-**Last Updated:** 01 January 2027
+**Last Updated:** 02 January 2027
 
 ---
 
@@ -88,6 +88,7 @@ The primary objective of these problems is to strengthen algorithmic fundamental
 | 1299 | Replace Elements with Greatest Element on Right Side | Running Maximum |
 | 0303 | Range Sum Query - Immutable | Prefix Sum |
 | 1991 | Find the Middle Index in Array | Running Sum / Prefix Sum |
+| 1480 | Running Sum of 1d Array | Running Sum / Prefix Sum |
 
 ---
 
